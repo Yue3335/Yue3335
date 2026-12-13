@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="63" height="24" viewBox="0 0 63 24" role="img" aria-label="LaTeX">
+  <title>LaTeX</title>
+  <rect x=".5" y=".5" width="62" height="23" rx="5" fill="#203746" stroke="#536B74"/>
+  <rect x="9" y="9" width="6" height="6" rx="1" fill="#80CCB4"/>
+  <text x="21" y="16" fill="#F4F6F1" font-family="system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="11.5" font-weight="600">LaTeX</text>
+</svg>
