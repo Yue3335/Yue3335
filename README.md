@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/blue-hour-still.webp">
-    <img src="assets/blue-hour.webp" width="100%" alt="A pixel-art desk at dusk. A cursor blinks on the monitor while a shooting star crosses the sky above a winding river.">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/violet-starlight.png">
+    <img src="assets/violet-starlight.webp" width="100%" alt="A white-haired character types at a desk in violet and pink light. Their hair sways as a meteor crosses the sky outside and the cursor blinks on the monitor.">
   </picture>
 </p>
 

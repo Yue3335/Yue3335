@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/blue-hour-still.webp">
-    <img src="assets/blue-hour.webp" width="100%" alt="暮色中的像素书桌，显示器上的光标轻轻闪烁，窗外一颗流星划过河谷上空。">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/violet-starlight.png">
+    <img src="assets/violet-starlight.webp" width="100%" alt="紫粉色的星夜里，白发角色坐在窗边打字，发梢随风轻摆。流星划过窗外，屏幕上的光标闪烁。">
   </picture>
 </p>
 
